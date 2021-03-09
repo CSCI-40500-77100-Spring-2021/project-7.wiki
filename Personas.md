@@ -5,7 +5,7 @@ Maria is a high school senior who just turned 18. She is currently taking an AP 
 
 ### Scenario  
 
-Maria’s economics teacher recently assigned him document-based questions for homework. One question focuses on Quantitative Easing (QE). This sparks her curiosity and She decides to explore the impact of quantitative easing on asset prices, specifically stocks. This is done as a personal research project. She decides to use a market index, the S&P 500, to track changes over time. She searches for when QE was first implemented and writes down the date. She also look at Assets: US Treasury Securities and Mortgage Back Securities from St. Louis Fed, matching up the dates.  
+Maria’s economics teacher recently assigned her document-based questions for homework. One question focuses on Quantitative Easing (QE). This sparks her curiosity and she decides to explore the impact of quantitative easing on asset prices, specifically stocks. This is done as a personal research project. She decides to use a market index, the S&P 500, to track changes over time. She searches for when QE was first implemented and writes down the date. She also look at Assets: US Treasury Securities and Mortgage Back Securities from St. Louis Fed, matching up the dates.  
 
 Maria opens the Stonks web app on her computer. She searches for the S&P 500 ticker and finds the price chart and places a marker on the day QE started. She narrows the chart range from 5 years before the recession prior to the Global Financial Crises and to current. She overlays the 2 indicators from the St. Louis Fed. By being able to visualize all 3 data series in one place, Maria can draw conclusions on what impact Quantitative Easing had on the stock market as a whole.  
 
