@@ -24,7 +24,7 @@ Bob does not know what stocks to invest in. He reads the newspaper daily, but th
 
 ## Scenarios
 
-### Tenzin
+### Fnu Tenzin Woeden
 Bob is an undergraduate student at Brooklyn College. In the past week at college, his friends have been talking about a company called GameStop, an electronic retail company. They believe that it has the potential to replace all other gaming retail companies. He is excited about the hype it has brought.  
 
 He has decided to invest in GameStop but does not know what the current price the stock is trading at. So, he goes to his computer and opens STONKS in his web browser. He types the symbol in the search bar and out pops the information about GameStop. He sees the stock price and other information about the stock.He is excited about the current price it is trading at. He wishes to invest in GameStop. He then puts in a position for GME. Every morning before he leaves for his classes, he goes to the STONKS website and updates himself on the current price of GameStop. He wishes to know the price of the stock so he can know when to sell it for a profit. 
