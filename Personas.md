@@ -22,7 +22,7 @@ Bob, age 23, is an undergraduate student studying at Brooklyn college. He is maj
 
 Bob does not know what stocks to invest in. He reads the newspaper daily, but the prices of the stocks have already changed by the time he wants to invest. He learns about the name STONKS (our web application name) from his friends who talk about it all day at college. He is excited to use STONKS as he believes that it is the way forward in educating himself about the stock market. 
 
-## Scenarios
+## GameStop
 
 ### Fnu Tenzin Woeden
 Bob is an undergraduate student at Brooklyn College. In the past week at college, his friends have been talking about a company called GameStop, an electronic retail company. They believe that it has the potential to replace all other gaming retail companies. He is excited about the hype it has brought.  
