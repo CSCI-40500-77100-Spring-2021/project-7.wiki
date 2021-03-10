@@ -1,5 +1,3 @@
-# Personas
-
 ## Maria - Enthusiast
 Maria is a high school senior who just turned 18. She is currently taking an AP economics course in high school. She aspires to major in business or finance. As such, Maria is interested in learning more about how the general stock market works, with an eye towards macro trends and index/passive funds. Individual stocks are not a primary focus. She is tech savvy as she spends most of her free time on social media (twitter, reddit, Instagram, snapchat) on her phone. She also enjoys playing all types of video games on her computer.  
 
