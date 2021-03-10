@@ -12,6 +12,6 @@ He has decided to invest in GameStop but does not know what the current price th
 
 # User stories 
 
-As a user, I want to be able to log in and check prices on stocks that are on my watchlist. 
-As a user, I want to be able see what the top gainer stocks are for the day. 
-As a user, I want to be able read a chart that is more beginner friendly. 
+* As a user, I want to be able to log in and check prices on stocks that are on my watchlist. 
+* As a user, I want to be able see what the top gainer stocks are for the day. 
+* As a user, I want to be able read a chart that is more beginner friendly. 
