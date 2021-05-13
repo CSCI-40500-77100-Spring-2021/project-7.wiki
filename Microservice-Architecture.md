@@ -11,7 +11,7 @@ We chose to refactor the wallet functionality from our application. One of the f
 
 ### Request from cURL
 
-- Return all user accrounts from database using this curl command:
+- Return all user accounts from database using this curl command:
 
   `curl -X GET http://18.191.207.224:5001/api/wallet/admin`
 
