@@ -1,8 +1,7 @@
 # Wallet Microservice
 
 ## Diagram
-
-![microservice-architecture](./images/microservice-architecture.png)
+![microservice-architecture](https://github.com/CSCI-40500-77100-Spring-2021/project-7/blob/main/images/microservice-architecture.png)
 
 ## Description
 
