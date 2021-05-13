@@ -9,31 +9,96 @@ We chose to refactor the wallet functionality from our application. One of the f
 
 ## Communicating with the Wallet Microservice
 
-### Request from cURL
+### Requests from cURL
 
-- Return all user accounts from database using this curl command:
+#### Return all user accounts from database using this curl command:
 
-  `curl -X GET http://18.191.207.224:5001/api/wallet/admin`
+```curl -X GET http://18.191.207.224:5001/api/wallet/admin```
 
-  Expected Response:
+Expected Response:
+```
+[
+  {
+    "_id": "609c10e54e91e42834ceb777",
+    "username": "cts",
+    "usdBalance": -850,
+    "createdAt": "2021-05-12T17:31:17.856Z",
+    "updatedAt": "2021-05-13T04:20:38.095Z",
+    "__v": 0
+  },
+  {
+    "_id": "609c10f14e91e42834ceb77c",
+    "username": "test5",
+    "usdBalance": 1600,
+    "createdAt": "2021-05-12T17:31:29.382Z",
+    "updatedAt": "2021-05-13T04:20:35.999Z",
+    "__v": 0
+  },
+]
+```  
 
-  ```
-  [{"_id":"609c10e54e91e42834ceb777","username":"cts","usdBalance":-650,"createdAt":"2021-05-12T17:31:17.856Z","updatedAt":"2021-05-12T23:26:29.440Z","__v":0},{"_id":"609c10ec4e91e42834ceb779","username":"test2","usdBalance":0,"createdAt":"2021-05-12T17:31:24.671Z","updatedAt":"2021-05-12T17:31:24.671Z","__v":0}]
-  ```
+#### Create a new user account through this curl command by replacing \<INPUT YOUR DESIRED USERNAME HERE\>:
 
-- Create a new user account through this curl command by replacing the desired username:
+```curl --header "Content-Type: application/json" --request POST --data '{"username":"<INPUT YOUR DESIRED USERNAME HERE>"}' http://18.191.207.224:5001/api/wallet/create```
 
-  ```
-  curl --header "Content-Type: application/json" --request POST --data '{"username":"<INPUT YOUR DESIRED USERNAME HERE>"}' http://18.191.207.224:5001/api/wallet/create
-  ```
 
-- Add a specified amount of money to a user's account using this curl command <INSERT DESIRED AMOUNT OF MONEY HERE>:
+Example: 
 
-  ```
-  curl --header "Content-Type: application/json" --request PUT --data '{"id":"609c93978460b61b3a4f5010", "usdAmount":"<INSERT DESIRED AMOUNT OF MONEY HERE>"}' http://18.191.207.224:5001/api/wallet/deposit
-  ```
+```curl --header "Content-Type: application/json" --request POST --data '{"username":"curlAccount"}' http://18.191.207.224:5001/api/wallet/create```
 
-Expected Response: `{"id":"609c93978460b61b3a4f5010","usdBalance":300}`
+Expected Response:
+```
+{
+  "id": "609cada1496bf621025a30c5",
+  "username": "curlAccount",
+  "usdBalance": 0
+}
+```
+
+#### Deposit specified amount of money to a user's account using this curl command; replace \<INPUT WALLET ID\> and \<INSERT DESIRED AMOUNT OF MONEY HERE\>:
+```curl --header "Content-Type: application/json" --request PUT --data '{"id":"<INPUT WALLET ID HERE>", "usdAmount":"<INSERT DESIRED AMOUNT OF MONEY HERE>"}' http://18.191.207.224:5001/api/wallet/deposit```
+
+Example:
+
+```curl --header "Content-Type: application/json" --request PUT --data '{"id":"609c93978460b61b3a4f5010", "usdAmount":"100"}' http://18.191.207.224:5001/api/wallet/deposit```
+
+Expected Response: 
+```
+{
+  "id": "609c93978460b61b3a4f5010",
+  "username": "xyz",
+  "usdBalance": 350
+}
+```
+
+#### Withdraw specified amount of money from a user's account using this curl command; replace \<INPUT WALLET ID\> and \<INSERT DESIRED AMOUNT OF MONEY HERE\>:
+```curl --header "Content-Type: application/json" --request PUT --data '{"id":"<INPUT WALLET ID HERE>", "usdAmount":"<INSERT DESIRED AMOUNT OF MONEY HERE>"}' http://18.191.207.224:5001/api/wallet/withdraw```
+
+
+Example:
+
+```curl --header "Content-Type: application/json" --request PUT --data '{"id":"609c93978460b61b3a4f5010", "usdAmount":"50"}' http://18.191.207.224:5001/api/wallet/withdraw```
+
+Expected Response: 
+```
+{
+  "walletID": "609c93978460b61b3a4f5010",
+  "username": "xyz",
+  "usdBalance": 500
+}
+```
+#### Delete a user's wallet using this curl command; replace \<INPUT WALLET ID\>:
+```curl --header "Content-Type: application/json" --request DELETE --data '{"id":"<INPUT WALLET ID HERE>"}' http://18.191.207.224:5001/api/wallet/delete```
+
+Example:
+
+```curl --header "Content-Type: application/json" --request DELETE --data '{"id":"609caa4132bbd8012d8acfcf"}' http://18.191.207.224:5001/api/wallet/delete```
+
+Expected Response:
+```
+{
+}
+```
 
 ## Wallet Microservice Characteristics
 
