@@ -27,13 +27,15 @@ app.post("/users/register", async (req, res) =>{
   });
 
   let errors = [];
-
+// validate fields are filled in
   if(!name || !email || !password || !password2){
     errors.push({ message: "Please enter all fields" })
   }
+// validate min pass length
   if(password.length < 6){
     errors.push({ message: "Password should be at least 6 characters" });
   }
+// make sure passwords are the same
   if(password != password2){
     errors.push({ message: "Passwords do not match" });
   }
@@ -41,11 +43,12 @@ app.post("/users/register", async (req, res) =>{
     res.render("register", { errors });
   }else{
     //for validation has passed
-
+// use bcrypt to hash password
     let hashedPassword = await bcrypt.hash(password, 10);
     console.log(hashedPassword);
 
     pool.query(
+// check if email is already registered
       `SELECT * FROM users
       WHERE email = $1`, [email], (err, results)=>{
         if(err){
@@ -53,11 +56,12 @@ app.post("/users/register", async (req, res) =>{
         }
 
         console.log(results.rows);
-
+// if results row are not empty then this email has been registered
         if(results.rows.length > 0){
           errors.push({message: "Email already registered"});
           res.render("register", {errors});
         }else{
+// insert new user record wit hashed password
           pool.query(
             `INSERT INTO users (name, email, password)
             VALUES ($1, $2, $3)
